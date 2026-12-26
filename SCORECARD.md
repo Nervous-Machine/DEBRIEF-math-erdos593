@@ -21,6 +21,7 @@ Record quality: full ledger. Opened at tier zero on 2026-11-14: the claim and it
 | 1 | 2026-11-17 | Nervous Machine (Heidi Bennett; Claude Code as the operating agent) | trace | yes | confirmed |
 | external-2026-11-17 | 2026-11-17 | None | replay | no | admitted |
 | palomar-2026-11-16 | 2026-11-16 | Palomar registry | rerun | no | confirmed |
+| external-2026-12-26 | 2026-12-26 | None | replay | no | admitted |
 
 ## Gaps, in the order that would settle things fastest
 
